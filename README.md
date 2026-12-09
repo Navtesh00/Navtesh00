@@ -21,7 +21,7 @@ I enjoy building practical products, exploring how systems work behind the inter
 - Building with React, TypeScript, Node.js and Express.
 - Interested in REST API design, databases, caching, queues and authentication.
 - Improving my engineering workflow through testing, Git, debugging and deployment.
-- Currently strengthening database design, authentication and system-design fundamentals.
+- Currently exploring how backend applications run and recover in production environments.
 
 ## Featured projects
 
@@ -65,10 +65,11 @@ A full-stack URL shortener built around a fast redirect path and asynchronous vi
 
 ## Currently learning
 
-- Database modelling, indexing and query fundamentals.
-- Authentication, authorization and secure API design.
-- Caching patterns, background jobs, retries and failure handling.
-- Testing, code review and maintainable project structure.
+- **Cloud deployment:** deploying backend applications to cloud servers and understanding the deployment lifecycle.
+- **Linux & server operations:** server processes, environment configuration, logs, ports, reverse proxies and keeping services running.
+- **Process management & recovery:** what happens when an application crashes or a server restarts, and how process managers restart services.
+- **Background job reliability:** retries, exponential backoff, failed-job handling, worker restarts and making jobs safe to run more than once.
+- **Production operations:** health checks, graceful shutdowns, monitoring and debugging issues in a deployed environment.
 
 ## Education
 
